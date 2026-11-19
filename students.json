@@ -1,0 +1,51 @@
+[
+    {
+        "first_name": "celine",
+        "last_name": "shawkan",
+        "email": "Celine.Shawkan@e.braude.ac.il",
+        "courses": [
+            "מחשוב ענן",
+            "חדוא 1",
+            "מבני נתונים ומבוא לאלגורתמים",
+            "אלגורתמים"
+        ],
+        "interesting_link": "https://github.com/"
+    },
+    {
+        "first_name": "Daniel",
+        "last_name": "Siso",
+        "email": "daniel.siso@e.braude.ac.il",
+        "courses": [
+            "מחשוב ענן",
+            "טכנולוגיות ווב",
+            "קומפילציה",
+            "אנגלית טכנית יישומית"
+        ],
+        "interesting_link": "https://github.com/"
+    },
+    {
+        "first_name": "יעל",
+        "last_name": "ורובלבסקי",
+        "email": "Yael.Wroblevsky@e.braude.ac.il",
+        "courses": [
+            "מחשוב ענן",
+            "טכנולוגיות ווב",
+            "קומפילציה",
+            "אנגלית טכנית יישומית"
+        ],
+        "interesting_link": "https://github.com/"
+    },
+    {
+        "first_name": "Arthur",
+        "last_name": "haimov",
+        "email": "Arthurhaimov@e.braude.ac.il",
+        "courses": [
+            "מחשוב ענן",
+            "טכנולוגיות ווב",
+            "קומפילציה",
+            "אנגלית טכנית יישומית"
+        ],
+        "interesting_link": "https://github.com/",
+        "favorite_show": "חברים בחווה"
+    }
+]
