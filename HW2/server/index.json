@@ -1,0 +1,651 @@
+[
+  {
+    "term": "accumulation",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "aggressive",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "alleles",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "alternaria",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "arvensis",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "biosynthesis",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "capacity",
+    "DocIDs": [
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "carotenoids",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "chamber",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/"
+    ]
+  },
+  {
+    "term": "chlorophyll",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "chromatography",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/"
+    ]
+  },
+  {
+    "term": "compatibility",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "composition",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "dahliae",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "dark",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "day",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "daylength",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "defense",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "deficiency",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "deficit",
+    "DocIDs": [
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "density",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "development",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "diseases",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "drought",
+    "DocIDs": [
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "epicoccum",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "epidemiology",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "essential",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "field",
+    "DocIDs": [
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "flux",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "fungal",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "fungi",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "fungus",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "genetics",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "genotype",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "growth",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "homolog",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "host",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "illumination",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/"
+    ]
+  },
+  {
+    "term": "infected",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "infection",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "inoculation",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "isolates",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "japanese",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "leaf",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/"
+    ]
+  },
+  {
+    "term": "leaves",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/",
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "light",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "longifolia",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "mentha",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/",
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/",
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "menthae",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "menthofuran",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "menthol",
+    "DocIDs": [
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "menthone",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "microbiota",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "micronutrient",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07"
+    ]
+  },
+  {
+    "term": "mint",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/",
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/",
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "monoterpene",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "monoterpenes",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "mve1",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "nematode",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "night",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "oil",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "pathogenicity",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "pathotypes",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "penetrans",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "peppermint",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/",
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196",
+      "https://doi.org/10.1071/PP9800693",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "phenotype",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "photon",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "photorespiration",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "photosynthesis",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "piperita",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/",
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "polygenic",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "pratylenchus",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "protein",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "puccinia",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "pulegone",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800685"
+    ]
+  },
+  {
+    "term": "resistance",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "respiration",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "rhizomes",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "roots",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "rust",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "saturation",
+    "DocIDs": [
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "sequencing",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "soil",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "soilborne",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "spearmint",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "sphaceloma",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/17390866/"
+    ]
+  },
+  {
+    "term": "stems",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/"
+    ]
+  },
+  {
+    "term": "stress",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "susceptibility",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "temperature",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/16656481/",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.1071/PP9800693"
+    ]
+  },
+  {
+    "term": "transcriptome",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/"
+    ]
+  },
+  {
+    "term": "vegetative",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "verticillium",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/",
+      "https://pubmed.ncbi.nlm.nih.gov/30832046/"
+    ]
+  },
+  {
+    "term": "virulence",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/"
+    ]
+  },
+  {
+    "term": "water",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  },
+  {
+    "term": "wilt",
+    "DocIDs": [
+      "https://pubmed.ncbi.nlm.nih.gov/30823166/",
+      "https://pubmed.ncbi.nlm.nih.gov/33218083/",
+      "https://pubmed.ncbi.nlm.nih.gov/35270144/",
+      "https://pubmed.ncbi.nlm.nih.gov/19424725/"
+    ]
+  },
+  {
+    "term": "yield",
+    "DocIDs": [
+      "https://doi.org/10.1300/J044v07n01_07",
+      "https://doi.org/10.1071/PP9800685",
+      "https://doi.org/10.5897/JMPR.9001196"
+    ]
+  }
+]
